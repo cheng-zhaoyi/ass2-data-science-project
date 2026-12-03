@@ -47,7 +47,7 @@ The pre-1900 record relies on sparse, Northern-Hemisphere-biased station coverag
 
 ```bash
 # 1. Clone / enter the project directory
-cd data-science-project
+cd ass2-data-science-project
 
 # 2. Create a virtual environment (optional but recommended)
 python -m venv venv
@@ -63,7 +63,7 @@ python analysis.ipynb
 ## Project Structure
 
 ```
-data-science-project/
+ass2-data-science-project/
 ├── analysis.ipynb         
 ├── requirements.txt       
 ├── GlobalTemperatures.csv
